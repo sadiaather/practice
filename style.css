@@ -1,3 +1,6 @@
+*body{
+box-sizing: border-box;
+}
 .but{
 background: #1090CB;
 color: white;
@@ -14,4 +17,42 @@ span{
 .con{
        background:#1090CB; 
        color: white;
+}
+.purple{
+    background: #9208D3;
+color: white;
+border-radius: 50px;
+width: 50px;
+}
+.blue{
+      background: #1090CB; 
+color: white;
+border-radius: 50px;
+width: 50px;
+}
+.sea{
+     background:  #08D3BB;
+color: white;
+border-radius: 50px;
+width: 50px;    
+}
+input{
+    width: 450px;
+height: 50px;
+opacity: 1;
+top: 4643px;
+left: 360px;
+border-radius: 10px;
+border: none;
+
+}
+.button{
+    width: 200px;
+    height: 50px;
+}
+.pic{
+    width: 100px;
+    gap: 50px;
+    margin: 20px;
+    margin-left: 200px;
 }
